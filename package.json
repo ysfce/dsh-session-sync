@@ -131,7 +131,7 @@
     }
   },
   "dependencies": {
-    "zod": "4.6.6"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@deepseek-ai/dsh-attachment": "0.3.0-rc.4",
